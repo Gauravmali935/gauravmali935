@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Gaurav 👋
 
-<!--
-**Gauravmali935/gauravmali935** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 .NET Developer (4+ years)
+🚀 Learning Angular (Full Stack)
+📍 India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* Working at Infosys as .NET Developer
+* Experience in ASP.NET, SQL Server
+* Building real-world applications
+* Currently learning Angular + AI integration
+
+---
+
+## 🛠 Tech Stack
+
+* .NET Core | ASP.NET Web API
+* Angular
+* SQL Server
+* Git
+
+---
+
+## 📌 Featured Projects
+
+* Gym Management System (Full Stack)
+* Data Sync Console App
+* AI Chat Application
+
+---
+
+## 📈 Goals
+
+* Become Full Stack Developer
+* Switch to product-based company
+* Build AI-powered apps
